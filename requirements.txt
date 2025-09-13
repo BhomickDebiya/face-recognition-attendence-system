@@ -1,0 +1,8 @@
+
+pip install PyMySQL
+pip install opencv-python
+pip install cmake
+pip install dlib
+pip install face-recognition
+pip install numpy
+pip install pillow
